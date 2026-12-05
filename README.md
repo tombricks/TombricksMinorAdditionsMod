@@ -7,3 +7,4 @@ GERMANY
 
 BRITAIN
 * Chamberlain/Churchill forming the National/Union Party if democracy has 100% support and stability is over 90%
+* Added events for abolishing the monarchy as Britain if you return to democratic after going to another ideology. Doing so also adds the Royal Stuart Society as the non-aligned party though at the moment you can't flip non-aligned.
