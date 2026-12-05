@@ -1,0 +1,10 @@
+﻿l_english:
+ TOMB_ENG_election_events.1.t: "Chamberlain forms National Party"
+ TOMB_ENG_election_events.1.d: "Despite being a Conservative Party leader, Neville Chamberlain has never been fond of the Conservative brand and the legacy it carries, running for parliament as a Unionist instead. Using his massive victory in the most recent general election as a popular mandate, the prime minister has announced the unification of pro-government parties into one National Party. The new party stands on a platform of moderatism, protecting the British union and opposing socialism."
+ TOMB_ENG_election_events.1.a: "Has he read The Importance of Being Earnest?"
+ ENG_national_party: "National Party"
+
+ TOMB_ENG_election_events.2.t: "Churchill forms Union Party"
+ TOMB_ENG_election_events.2.d: "Despite being a Conservative Party leader, Winston Churchill has never been fond of the Conservative brand and the legacy it carries, running for parliament as a Constitutionalist instead. Using his massive victory in the most recent general election as a popular mandate, the prime minister has announced the unification of pro-government parties into one Union Party. The new party stands on a platform of moderatism, protecting the British union and opposing socialism."
+ TOMB_ENG_election_events.2.a: "Has he read The Importance of Being Earnest?"
+ ENG_union_party: "Union Party"

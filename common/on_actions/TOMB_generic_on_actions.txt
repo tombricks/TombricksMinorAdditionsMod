@@ -1,0 +1,26 @@
+on_actions = {
+	on_peaceconference_started = {
+		effect = {
+			FROM = {
+				set_variable = { before_peaceconference_ideology = current_party_ideology_group }
+			}
+		}
+	}
+	on_puppet = {
+		effect = {
+			if = {
+				limit = {
+					has_variable = before_peaceconference_ideology
+					check_variable = {
+						FROM.current_party_ideology_group = before_peaceconference_ideology
+					}
+				}
+				log = "[ROOT.GetTag] has been puppeted by [FROM.GetTag] while sharing the ideology of [?before_peaceconference_ideology.GetTokenKey]"
+				save_event_target_as = subject_country
+				FROM = {
+					country_event = { id = TOMB_peaceconference_events.1 hours = 6 }
+				}
+			}
+		}
+	}
+}

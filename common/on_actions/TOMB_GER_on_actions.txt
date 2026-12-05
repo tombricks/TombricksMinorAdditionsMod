@@ -1,0 +1,24 @@
+on_actions = {
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { NOT = { original_tag = GER } }
+					FROM.FROM = { state = 64 }
+					FROM = { tag = GER }
+					GER = {
+						has_country_leader = {
+							character = GER_adolf_hitler
+							ruling_only = yes
+						}
+						owns_state = 64
+						surrender_progress > 0.1
+					}
+				}
+				GER = {
+					country_event = { id = TOMB_GER_hitler_dead_events.1 days = 1 random_hours = 3 }
+				}
+			}
+		}
+	}
+}

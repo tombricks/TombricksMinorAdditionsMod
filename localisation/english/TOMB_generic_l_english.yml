@@ -1,0 +1,5 @@
+﻿l_english:
+ TOMB_peaceconference_events.1.t: "The Question of [?event_target:subject_country.GetLeader]"
+ TOMB_peaceconference_events.1.d: "The pre-existing [?event_target:subject_country.GetRulingIdeology] regime will be useful in cementing our rule in [?event_target:subject_country.GetNameDef] as we will not need to install a whole new administration. However, it could do with some personnel changes, particularly their leader [?event_target:subject_country.GetLeader] who we just defeated in battle."
+ TOMB_peaceconference_events.1.a: "[?event_target:subject_country.GetLeader.GetHerHisCap] reign is up."
+ TOMB_peaceconference_events.1.b: "Let [?event_target:subject_country.GetLeader.GetHerHim] stay on."

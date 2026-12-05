@@ -1,0 +1,38 @@
+add_namespace = TOMB_ENG_election_events
+
+country_event = {
+	id = TOMB_ENG_election_events.1 # Chamberlain forms the National Party
+	title = TOMB_ENG_election_events.1.t
+	desc = TOMB_ENG_election_events.1.d
+	picture = GFX_report_event_chamberlain_announce
+
+	is_triggered_only = yes
+
+	option = {
+		name = TOMB_ENG_election_events.1.a
+		set_party_name = {
+			ideology = democratic
+			name = ENG_national_party
+			long_name = ENG_national_party
+		}
+		add_stability = 0.05
+	}
+}
+country_event = {
+	id = TOMB_ENG_election_events.2 # Churchill forms the Union Party
+	title = TOMB_ENG_election_events.2.t
+	desc = TOMB_ENG_election_events.2.d
+	picture = GFX_report_event_degaulle_churchill
+
+	is_triggered_only = yes
+
+	option = {
+		name = TOMB_ENG_election_events.2.a
+		set_party_name = {
+			ideology = democratic
+			name = ENG_union_party
+			long_name = ENG_union_party
+		}
+		add_stability = 0.05
+	}
+}

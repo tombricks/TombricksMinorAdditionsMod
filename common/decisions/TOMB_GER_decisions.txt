@@ -1,0 +1,35 @@
+foreign_politics = {
+	TOMB_GER_give_southern_sudetenland_to_austria_decision = {
+
+		allowed = {
+			original_tag = GER
+		}
+
+		visible = {
+			owns_state = 972
+			controls_state = 972
+			has_subject = AUS
+		}
+
+		available = {
+		}
+
+		cost = 15
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		complete_effect = {
+			AUS = {
+				country_event = { id = TOMB_GER_events.1 hours = 6 }
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			AUS = {
+				event_option_tooltip = TOMB_GER_events.1.a
+			}
+		}
+	}
+}

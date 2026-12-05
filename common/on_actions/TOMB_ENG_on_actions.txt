@@ -1,0 +1,34 @@
+on_actions = {
+	#on_new_term_election = {
+	#	effect = {
+	#		if = {
+	#			limit = {
+	#				tag = ENG
+	#				democratic > 0.99
+	#				has_stability > 0.9
+	#				NOT = { has_country_flag = ENG_renamed_conservatives }
+	#			}
+	#			if = {
+	#				limit = {
+	#					has_country_leader = {
+	#						character = ENG_neville_chamberlain
+	#						ruling_only = yes
+	#					}
+	#				}
+	#				set_country_flag = ENG_renamed_conservatives
+	#				country_event = { id = TOMB_ENG_election_events.1 days = 3 }
+	#			}
+	#			else_if = {
+	#				limit = {
+	#					has_country_leader = {
+	#						character = ENG_winston_churchill
+	#						ruling_only = yes
+	#					}
+	#				}
+	#				set_country_flag = ENG_renamed_conservatives
+	#				country_event = { id = TOMB_ENG_election_events.2 days = 3 }
+	#			}
+	#		}
+	#	}
+	#}
+}

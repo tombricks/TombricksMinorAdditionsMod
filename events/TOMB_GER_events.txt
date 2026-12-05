@@ -1,0 +1,89 @@
+add_namespace = TOMB_GER_events
+add_namespace = TOMB_GER_hitler_dead_events
+
+country_event = {
+	id = TOMB_GER_events.1
+	title = TOMB_GER_events.1.t
+	desc = TOMB_GER_events.1.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = TOMB_GER_events.1.a
+		ai_chance = {
+			base = 95
+		}
+		transfer_state = 972
+		add_state_core = 972
+	}
+	option = {
+		name = TOMB_GER_events.1.b
+		ai_chance = {
+			base = 5
+		}
+	}
+}
+# Hitler suicide upon fall of Berlin not in civil war
+country_event = {
+	id = TOMB_GER_hitler_dead_events.1
+	title = TOMB_GER_hitler_dead_events.1.t
+	desc = TOMB_GER_hitler_dead_events.1.d
+	picture = GFX_report_event_german_reichstag_bombed
+
+	is_triggered_only = yes
+	
+	option = {
+		name = TOMB_GER_hitler_dead_events.1.a # Doenitz
+		ai_chance = {
+			base = 10
+		}
+		GER_adolf_hitler = { retire = yes }
+		GER_karl_donitz = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = nazism
+					expire = "1965.1.1.1"
+				}
+			}		
+		}
+		news_event = TOMB_GER_hitler_dead_events.2
+	}
+	
+	option = {
+		name = TOMB_GER_hitler_dead_events.1.b # Goering
+		ai_chance = {
+			base = 5
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		GER_adolf_hitler = { retire = yes }
+		GER_hermann_goring = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = nazism
+					expire = "1965.1.1.1"
+				}
+			}		
+		}
+		news_event = TOMB_GER_hitler_dead_events.2
+	}
+}
+
+news_event = {
+	id = TOMB_GER_hitler_dead_events.2
+	title = TOMB_GER_hitler_dead_events.2.t
+	desc = TOMB_GER_hitler_dead_events.2.d
+	picture = GFX_news_event_german_reichstag_ruins
+
+	major = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = TOMB_GER_hitler_dead_events.2.a
+	}
+}
