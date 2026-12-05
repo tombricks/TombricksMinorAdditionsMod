@@ -1,0 +1,13 @@
+characters = {
+	ENG_henry_stuart_wheatly_crowe = {
+		name = ENG_henry_stuart_wheatly_crowe
+		portraits = {
+			civilian = {
+				large = GFX_NZL_john_ormond
+			}
+			army = {
+				small = "GFX_NZL_michael_joseph_savage_small"
+			}
+		}
+	}
+}

@@ -1,0 +1,3 @@
+ENG = {
+	recruit_character = ENG_henry_stuart_wheatly_crowe
+}

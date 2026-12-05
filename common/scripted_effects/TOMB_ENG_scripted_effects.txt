@@ -1,0 +1,43 @@
+ENG_abolish_monarchy = {
+	set_country_flag = ENG_republic_established
+	if = {
+		limit = {
+			has_global_flag = ENG_became_england
+		}
+		set_cosmetic_tag = ENG_england_republic
+	}
+	else = {
+		set_cosmetic_tag = ENG_republic
+	}
+	if = { limit = { has_idea = george_v } remove_ideas = george_v }
+	if = { limit = { has_idea = ENG_king_edward } remove_ideas = ENG_king_edward }
+	if = { limit = { has_idea = ENG_king_edward_fascism } remove_ideas = ENG_king_edward_fascism }
+	if = { limit = { has_idea = ENG_george_vi } remove_ideas = ENG_george_vi }
+
+	set_party_name = {
+		ideology = neutrality
+		name = ENG_royal_stuart_society
+		long_name = ENG_royal_stuart_society
+	}
+	hidden_effect = {
+		ENG_henry_stuart_wheatly_crowe = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = oligarchism
+					traits = { BEL_royal_regent }
+				}
+			}
+			add_advisor_role = {
+				advisor = {
+					slot = political_advisor
+					cost = 50
+					idea_token = ENG_henry_stuart_wheatly_crowe
+					traits = {
+						staunch_monarchist
+					}
+				}
+			}
+		}
+	}
+}

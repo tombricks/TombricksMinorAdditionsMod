@@ -1,34 +1,64 @@
 on_actions = {
-	#on_new_term_election = {
-	#	effect = {
-	#		if = {
-	#			limit = {
-	#				tag = ENG
-	#				democratic > 0.99
-	#				has_stability > 0.9
-	#				NOT = { has_country_flag = ENG_renamed_conservatives }
-	#			}
-	#			if = {
-	#				limit = {
-	#					has_country_leader = {
-	#						character = ENG_neville_chamberlain
-	#						ruling_only = yes
-	#					}
-	#				}
-	#				set_country_flag = ENG_renamed_conservatives
-	#				country_event = { id = TOMB_ENG_election_events.1 days = 3 }
-	#			}
-	#			else_if = {
-	#				limit = {
-	#					has_country_leader = {
-	#						character = ENG_winston_churchill
-	#						ruling_only = yes
-	#					}
-	#				}
-	#				set_country_flag = ENG_renamed_conservatives
-	#				country_event = { id = TOMB_ENG_election_events.2 days = 3 }
-	#			}
-	#		}
-	#	}
-	#}
+	on_new_term_election = {
+		effect = {
+			if = {
+				limit = {
+					tag = ENG
+					democratic > 0.99
+					has_stability > 0.9
+					NOT = { has_country_flag = ENG_renamed_conservatives }
+				}
+				if = {
+					limit = {
+						has_country_leader = {
+							character = ENG_neville_chamberlain
+							ruling_only = yes
+						}
+					}
+					set_country_flag = ENG_renamed_conservatives
+					country_event = { id = TOMB_ENG_election_events.1 days = 3 }
+				}
+				else_if = {
+					limit = {
+						has_country_leader = {
+							character = ENG_winston_churchill
+							ruling_only = yes
+						}
+					}
+					set_country_flag = ENG_renamed_conservatives
+					country_event = { id = TOMB_ENG_election_events.2 days = 3 }
+				}
+			}
+		}
+	}
+	on_ruling_party_change = {
+		effect = {
+			if = {
+				limit = {
+					tag = ENG
+					has_government = democratic
+					NOT = { has_country_flag = ENG_republic_established }
+				}
+				if = {
+					limit = {
+						check_variable = { old_ideology_token = token:communism }
+					}
+					set_cosmetic_tag = ENG_provisional_republic # Are we bringing *back* the monarchy
+					country_event = { id = TOMB_ENG_monarchy_events.1 days = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { old_ideology_token = token:fascism }
+					}
+					country_event = { id = TOMB_ENG_monarchy_events.2 days = 1 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { old_ideology_token = token:neutrality }
+					}
+					country_event = { id = TOMB_ENG_monarchy_events.3 days = 1 }
+				}
+			}
+		}
+	}
 }
