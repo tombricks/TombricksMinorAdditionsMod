@@ -3,7 +3,7 @@ add_namespace = TOMB_ENG_election_events
 country_event = {
 	id = TOMB_ENG_election_events.1 # Chamberlain forms the National Party
 	title = TOMB_ENG_election_events.1.t
-	desc = TOMB_ENG_election_events.1.d
+	desc = TOMB_ENG_election_events.1.desc
 	picture = GFX_report_event_chamberlain_announce
 	
 	is_triggered_only = yes
@@ -21,7 +21,7 @@ country_event = {
 country_event = {
 	id = TOMB_ENG_election_events.2 # Churchill forms the Union Party
 	title = TOMB_ENG_election_events.2.t
-	desc = TOMB_ENG_election_events.2.d
+	desc = TOMB_ENG_election_events.2.desc
 	picture = GFX_report_event_degaulle_churchill
 	
 	is_triggered_only = yes
@@ -41,7 +41,7 @@ add_namespace = TOMB_ENG_monarchy_events
 country_event = {
 	id = TOMB_ENG_monarchy_events.1 # Communism
 	title = TOMB_ENG_monarchy_events.1.t
-	desc = TOMB_ENG_monarchy_events.1.d
+	desc = TOMB_ENG_monarchy_events.1.desc
 	picture = GFX_report_event_generic_parliament
 	
 	is_triggered_only = yes
@@ -61,7 +61,7 @@ country_event = {
 country_event = {
 	id = TOMB_ENG_monarchy_events.2 # Fascism
 	title = TOMB_ENG_monarchy_events.2.t
-	desc = TOMB_ENG_monarchy_events.2.d
+	desc = TOMB_ENG_monarchy_events.2.desc
 	picture = GFX_report_event_generic_parliament
 	
 	is_triggered_only = yes
@@ -79,7 +79,7 @@ country_event = {
 country_event = {
 	id = TOMB_ENG_monarchy_events.3 # Neutrality
 	title = TOMB_ENG_monarchy_events.3.t
-	desc = TOMB_ENG_monarchy_events.3.d
+	desc = TOMB_ENG_monarchy_events.3.desc
 	picture = GFX_report_event_generic_parliament
 	
 	is_triggered_only = yes
@@ -97,7 +97,7 @@ country_event = {
 news_event = {
 	id = TOMB_ENG_monarchy_events.101
 	title = TOMB_ENG_monarchy_events.101.t
-	desc = TOMB_ENG_monarchy_events.101.d
+	desc = TOMB_ENG_monarchy_events.101.desc
 	picture = GFX_news_event_eng_imperial_conference
 
 	major = yes
@@ -110,7 +110,7 @@ news_event = {
 news_event = {
 	id = TOMB_ENG_monarchy_events.102
 	title = TOMB_ENG_monarchy_events.102.t
-	desc = TOMB_ENG_monarchy_events.102.d
+	desc = TOMB_ENG_monarchy_events.102.desc
 	picture = GFX_news_event_eng_imperial_conference
 
 	major = yes
@@ -123,7 +123,7 @@ news_event = {
 news_event = {
 	id = TOMB_ENG_monarchy_events.103
 	title = TOMB_ENG_monarchy_events.103.t
-	desc = TOMB_ENG_monarchy_events.103.d
+	desc = TOMB_ENG_monarchy_events.103.desc
 	picture = GFX_news_event_eng_imperial_conference
 
 	major = yes

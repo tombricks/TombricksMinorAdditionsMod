@@ -2,7 +2,7 @@
  TOMB_GER_give_southern_sudetenland_to_austria_decision: "Give [972.GetName] to [AUS.GetNameDef]"
  TOMB_GER_give_southern_sudetenland_to_austria_decision_desc: "We have the opportunity to reunite Austria with the southern part of the Sudetenland it used to consider a part of itself."
  TOMB_GER_events.1.t: "[GER.GetNameDefCap] offers us [972.GetName]"
- TOMB_GER_events.1.d: "[GER.GetNameDefCap] has offered to transfer [972.GetName] to us, the southern part of the Sudetenland which formed an integral part of Austria for centuries prior to our dismemberment following the Great War."
+ TOMB_GER_events.1.desc: "[GER.GetNameDefCap] has offered to transfer [972.GetName] to us, the southern part of the Sudetenland which formed an integral part of Austria for centuries prior to our dismemberment following the Great War."
  TOMB_GER_events.1.a: "Welcome home!"
  TOMB_GER_events.1.b: "We are fine as is."
 
@@ -14,10 +14,10 @@
  AUS_GER_fascism_autonomy_satellite_DEF: "Land Österreich"
 
  TOMB_GER_hitler_dead_events.1.t: "Hitler commits suicide"
- TOMB_GER_hitler_dead_events.1.d: "As it became apparent that Berlin would fall to the enemy imminently, the Führer decided to commit suicide rather than be captured by [64.CONTROLLER.GetAdjective] forces. In his last will and testament, he left the supreme command of the nation to..."
+ TOMB_GER_hitler_dead_events.1.desc: "As it became apparent that Berlin would fall to the enemy imminently, the Führer decided to commit suicide rather than be captured by [64.CONTROLLER.GetAdjective] forces. In his last will and testament, he left the supreme command of the nation to..."
  TOMB_GER_hitler_dead_events.1.a: "...Dönitz. He has remained fiercly loyal."
  TOMB_GER_hitler_dead_events.1.b: "...Göring. He is the designated successor."
 
  TOMB_GER_hitler_dead_events.2.t: "Hitler Found Dead"
- TOMB_GER_hitler_dead_events.2.d: "With the capture of Berlin, German state media announced that Hitler had committed suicide. Choosing death over seeing enemy take over the country, the leader evidently took his own life rather than risk capture.\n\nIn the broadcast announcing his death, state media announced that the Führer had appointed [GER.GetLeader] to be his successor as supreme commander of Reich forces."
+ TOMB_GER_hitler_dead_events.2.desc: "With the capture of Berlin, German state media announced that Hitler had committed suicide. Choosing death over seeing enemy take over the country, the leader evidently took his own life rather than risk capture.\n\nIn the broadcast announcing his death, state media announced that the Führer had appointed [GER.GetLeader] to be his successor as supreme commander of Reich forces."
  TOMB_GER_hitler_dead_events.2.a: "What a coward."

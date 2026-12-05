@@ -3,7 +3,7 @@ add_namespace = TOMB_peaceconference_events
 country_event = {
 	id = TOMB_peaceconference_events.1
 	title = TOMB_peaceconference_events.1.t
-	desc = TOMB_peaceconference_events.1.d
+	desc = TOMB_peaceconference_events.1.desc
 	picture = GFX_report_event_generic_rally_3
 
 	is_triggered_only = yes

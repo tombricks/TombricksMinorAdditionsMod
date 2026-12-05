@@ -4,7 +4,7 @@ add_namespace = TOMB_GER_hitler_dead_events
 country_event = {
 	id = TOMB_GER_events.1
 	title = TOMB_GER_events.1.t
-	desc = TOMB_GER_events.1.d
+	desc = TOMB_GER_events.1.desc
 	picture = GFX_report_event_german_speech
 
 	is_triggered_only = yes
@@ -28,7 +28,7 @@ country_event = {
 country_event = {
 	id = TOMB_GER_hitler_dead_events.1
 	title = TOMB_GER_hitler_dead_events.1.t
-	desc = TOMB_GER_hitler_dead_events.1.d
+	desc = TOMB_GER_hitler_dead_events.1.desc
 	picture = GFX_report_event_german_reichstag_bombed
 
 	is_triggered_only = yes
@@ -77,7 +77,7 @@ country_event = {
 news_event = {
 	id = TOMB_GER_hitler_dead_events.2
 	title = TOMB_GER_hitler_dead_events.2.t
-	desc = TOMB_GER_hitler_dead_events.2.d
+	desc = TOMB_GER_hitler_dead_events.2.desc
 	picture = GFX_news_event_german_reichstag_ruins
 
 	major = yes
