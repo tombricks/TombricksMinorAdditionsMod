@@ -21,6 +21,18 @@ on_actions = {
 					country_event = { id = TOMB_peaceconference_events.1 hours = 6 }
 				}
 			}
+			else_if = {
+				limit = {
+					FROM = {
+						tag = GER
+						has_government = fascism
+					}
+					original_tag = ENG
+				}
+				FROM = {
+					country_event = TOMB_GER_puppet_events.1
+				}
+			}
 		}
 	}
 }

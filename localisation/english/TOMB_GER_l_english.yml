@@ -1,4 +1,6 @@
 ﻿l_english:
+ TOMB_GER_loyal_puppet: "Loyal Puppet"
+
  TOMB_GER_give_southern_sudetenland_to_austria_decision: "Give [972.GetName] to [AUS.GetNameDef]"
  TOMB_GER_give_southern_sudetenland_to_austria_decision_desc: "We have the opportunity to reunite Austria with the southern part of the Sudetenland it used to consider a part of itself."
  TOMB_GER_events.1.t: "[GER.GetNameDefCap] offers us [972.GetName]"
@@ -21,3 +23,10 @@
  TOMB_GER_hitler_dead_events.2.t: "Hitler Found Dead"
  TOMB_GER_hitler_dead_events.2.desc: "With the capture of Berlin, German state media announced that Hitler had committed suicide. Choosing death over seeing enemy take over the country, the leader evidently took his own life rather than risk capture.\n\nIn the broadcast announcing his death, state media announced that the Führer had appointed [GER.GetLeader] to be his successor as supreme commander of Reich forces."
  TOMB_GER_hitler_dead_events.2.a: "What a coward."
+
+ TOMB_GER_puppet_events.1.t: "On the Government of [ENG.GetNonideologyNameDef]"
+ TOMB_GER_puppet_events.1.desc: "We have had a few proposals on who to appoint as the leader of our new client regime in Britain. The first is Oswald Mosley, the established leader of the British fascist movement. The second is William Joyce, our most loyal puppet in the country. The third is David Lloyd George, the former Liberal prime minister who has championed opposition to war and co-operation with Germany. The last is Edward VIII, the wildly popular sympathising monarch."
+ TOMB_GER_puppet_events.1.a: "We'll go with Oswald Mosley."
+ TOMB_GER_puppet_events.1.b: "We'll go with William Joyce."
+ TOMB_GER_puppet_events.1.c: "We'll go with David Lloyd George."
+ TOMB_GER_puppet_events.1.d: "We'll go with Edward VIII."

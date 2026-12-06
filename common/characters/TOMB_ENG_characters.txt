@@ -10,4 +10,7 @@ characters = {
 			}
 		}
 	}
+	ENG_william_joyce = {
+		name = ENG_william_joyce
+	}
 }

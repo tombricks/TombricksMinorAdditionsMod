@@ -1,0 +1,6 @@
+leader_traits = {
+	TOMB_GER_loyal_puppet = {
+		random = no
+		autonomy_gain = -0.1
+	}
+}

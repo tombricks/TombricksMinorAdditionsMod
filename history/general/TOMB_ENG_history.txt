@@ -1,3 +1,4 @@
 ENG = {
 	recruit_character = ENG_henry_stuart_wheatly_crowe
+	recruit_character = ENG_william_joyce
 }

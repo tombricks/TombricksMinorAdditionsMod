@@ -1,5 +1,4 @@
 add_namespace = TOMB_GER_events
-add_namespace = TOMB_GER_hitler_dead_events
 
 country_event = {
 	id = TOMB_GER_events.1
@@ -24,6 +23,9 @@ country_event = {
 		}
 	}
 }
+
+add_namespace = TOMB_GER_hitler_dead_events
+
 # Hitler suicide upon fall of Berlin not in civil war
 country_event = {
 	id = TOMB_GER_hitler_dead_events.1
@@ -85,5 +87,203 @@ news_event = {
 	
 	option = {
 		name = TOMB_GER_hitler_dead_events.2.a
+	}
+}
+
+add_namespace = TOMB_GER_puppet_events
+
+country_event = {
+	id = TOMB_GER_puppet_events.1 # Britain
+	title = TOMB_GER_puppet_events.1.t
+	desc = TOMB_GER_puppet_events.1.desc
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_event_target = subject_country
+					}
+				}
+				random_country = {
+					limit = {
+						is_subject_of = PREV
+						original_tag = ENG
+					}
+					save_event_target_as = subject_country
+				}
+			}
+		}
+	}
+
+	option = {
+		name = TOMB_GER_puppet_events.1.a # Mosley
+		trigger = { # Don't want to be stealing Mosley
+			event_target:subject_country = {
+				NOT = {
+					any_other_country = {
+						has_country_leader = {
+							character = ENG_oswald_mosley
+							ruling_only = yes
+						}
+					}
+				}
+			}
+		}
+		event_target:subject_country = {
+			hidden_effect = {
+				random_other_country = {
+					limit = {
+						has_character = ENG_oswald_mosley
+					}
+					ENG_oswald_mosley = {
+						set_nationality = PREV.PREV
+					}
+				} 
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_country_leader = {
+							character = ENG_oswald_mosley
+							ruling_only = yes
+						}
+					}
+				}
+				promote_character = ENG_oswald_mosley
+			}
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			set_cosmetic_tag = ENG_mosley_regime
+		}
+	}
+	option = {
+		name = TOMB_GER_puppet_events.1.b # Joyce
+		event_target:subject_country = {
+			hidden_effect = {
+				random_other_country = {
+					limit = {
+						has_character = ENG_william_joyce
+					}
+					ENG_william_joyce = {
+						set_nationality = PREV.PREV
+					}
+				} 
+			}
+			set_party_name = {
+				ideology = fascism
+				name = ENG_national_socialist_league_party
+				long_name = ENG_national_socialist_league_party
+			}
+			if = {
+				limit = {
+					can_be_country_leader = ENG_william_joyce
+				}
+				promote_character = ENG_william_joyce
+			}
+			else = {
+				add_country_leader_role = {
+					character = ENG_william_joyce
+					promote_leader = yes
+					country_leader = {
+						ideology = nazism
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+			add_country_leader_trait = TOMB_GER_loyal_puppet
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			set_cosmetic_tag = ENG_joyce_regime
+		}
+	}
+	option = {
+		name = TOMB_GER_puppet_events.1.c # Lloyd-George
+		event_target:subject_country = {
+			hidden_effect = {
+				random_other_country = {
+					limit = {
+						has_character = ENG_david_lloyd_george
+					}
+					ENG_david_lloyd_george = {
+						set_nationality = PREV.PREV
+					}
+				} 
+			}
+			set_party_name = {
+				ideology = neutrality
+				name = ENG_progressive_party
+				long_name = ENG_progressive_party
+			}
+			if = {
+				limit = {
+					can_be_country_leader = ENG_david_lloyd_george
+				}
+				promote_character = ENG_david_lloyd_george
+			}
+			else = {
+				add_country_leader_role = {
+					character = ENG_david_lloyd_george
+					promote_leader = yes
+					country_leader = {
+						ideology = moderatism
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			set_cosmetic_tag = ENG_lloyd_regime
+			hidden_effect = {
+				set_popularities = {
+					neutrality = 60
+					fascism = 13.33
+					democratic = 13.34
+					communism = 13.33
+				}
+			}
+		}
+	}
+	option = {
+		name = TOMB_GER_puppet_events.1.d # Edward
+		event_target:subject_country = {
+			set_party_name = {
+				ideology = neutrality
+				name = ENG_neutrality_party_kings_party
+				long_name = ENG_neutrality_party_kings_party
+			}
+			create_country_leader = {
+				name = "Edward VIII"
+				desc = "POLITICS_EDWARD_EDWARD_DESC"
+				picture = GFX_portrait_Edward_VIII
+				expire = "1965.1.1"
+				ideology = oligarchism
+				traits = {
+					inexperienced_imperialist				
+				}
+			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			set_cosmetic_tag = ENG_lloyd_regime
+			hidden_effect = {
+				set_popularities = {
+					neutrality = 60
+					fascism = 13.33
+					democratic = 13.34
+					communism = 13.33
+				}
+			}
+		}
 	}
 }

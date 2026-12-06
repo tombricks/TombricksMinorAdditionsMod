@@ -7,7 +7,6 @@
  ENG_england_provisional_republic_DEF: "England"
  ENG_england_provisional_republic_democratic: "Convention Government of England"
  ENG_england_provisional_republic_democratic_DEF: "the Convention Government of England"
-
  ENG_republic: "Great Britain"
  ENG_republic_DEF: "Great Britain"
  ENG_republic_democratic: "Commonwealth of Britain"
@@ -24,15 +23,23 @@
  ENG_england_republic_fascism_DEF: "the English Protectorate"
  ENG_england_republic_neutrality: "$ENG_stuart_neutrality$"
  ENG_england_republic_neutrality_DEF: "$ENG_stuart_neutrality_DEF$"
-
- ENG_stuart_neutrality: "Most Faithful Kingdoms of England, Scotland and Ireland"
- ENG_stuart_neutrality_DEF: "the Most Faithful Kingdoms of England, Scotland and Ireland"
+ ENG_stuart_neutrality: "Faithful Kingdoms of England, Scotland and Ireland"
+ ENG_stuart_neutrality_DEF: "the Faithful Kingdoms of England, Scotland and Ireland"
+ ENG_mosley_regime_fascism: "Kingdom of Greater Britain"
+ ENG_mosley_regime_fascism_DEF: "the Kingdom of Greater Britain"
+ ENG_joyce_regime_fascism: "State of Britain"
+ ENG_joyce_regime_fascism_DEF: "the State of Britain"
+ ENG_lloyd_regime_neutrality: "Kingdom of Great Britain"
+ ENG_lloyd_regime_neutrality_DEF: "the Kingdom of Great Britain"
 
  ENG_national_party: "National Party"
  ENG_union_party: "Union Party"
  ENG_royal_stuart_society: "Royal Stuart Society"
+ ENG_national_socialist_league_party: "National Socialist League"
+ ENG_progressive_party: "Progressive Party"
 
  ENG_henry_stuart_wheatly_crowe: "Henry Stuart Wheatly-Crowe"
+ ENG_william_joyce: "William Joyce"
 
  TOMB_ENG_election_events.1.t: "Chamberlain forms National Party"
  TOMB_ENG_election_events.1.desc: "Despite being a Conservative Party leader, Neville Chamberlain has never been fond of the Conservative brand and the legacy it carries, running for parliament as a Unionist instead. Using his massive victory in the most recent general election as a popular mandate, the prime minister has announced the unification of pro-government parties into one National Party. The new party stands on a platform of moderatism, protecting the British union and opposing socialism."
